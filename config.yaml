@@ -1,0 +1,9 @@
+excel_path: data/Quotazioni_Fantacalcio_Stagione_2025_26.xlsx
+tier_column: price
+modules:
+  primary: "4-2-3-1"
+  backup: "4-4-2"
+budget: 400
+budget_cap: 400
+max_gk: 2
+polyvalence_bonus: 0.15
