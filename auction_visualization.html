@@ -439,7 +439,7 @@
         // Load and process CSV data
         async function loadAuctionData() {
             try {
-                const response = await fetch('output/bids/sealed_bids_round1.csv');
+                const response = await fetch('output/bids/sealed_bids_round1_antiparity.csv');
                 const csvText = await response.text();
                 allPlayers = parseCSV(csvText);
                 

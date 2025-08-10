@@ -1,0 +1,29 @@
+Player,Team,Role,Market_Price,Bid_Amount,Priority,Notes,FVM,Convenienza_Today,Auction_Value,Strategy_Type
+Jimenez A.,Milan,Dd;Ds;E,5,15.1,HIGH,Balanced Premium: 1.41,18,1.41,20.585701499999995,balanced
+Darmian,Inter,B;Dd;E,4,14.1,HIGH,Balanced Premium: 1.41,14,1.41,16.372347599999998,balanced
+Carlos Augusto,Inter,B;Ds;E,10,19.9,HIGH,Balanced Premium: 1.39,31,1.39,41.447678999999994,balanced
+Marusic,Lazio,Dd;Ds;E,8,17.9,HIGH,Balanced Premium: 1.39,23,1.39,32.777925599999996,balanced
+Da Cunha,Como,C;W;T,12,18.8,HIGH,Balanced Premium: 1.08,33,1.08,38.525046,balanced
+Calhanoglu,Inter,M;C,23,25.0,HIGH,Balanced Premium: 1.00,152,1.0,79.7010375,balanced
+Ederson D.S.,Atalanta,M;C,15,15.0,MEDIUM,Balanced Good: 0.92,58,0.92,40.857476625000004,balanced
+Frattesi,Inter,C;T,14,15.0,MEDIUM,Balanced Good: 0.92,54,0.92,37.923155550000004,balanced
+Zambo Anguissa,Napoli,M;C,15,15.0,MEDIUM,Balanced Good: 0.91,54,0.91,39.99135853124999,balanced
+Pavard,Inter,Dd;Dc,8,11.0,MEDIUM,Balanced Good: 0.89,23,0.89,19.757346524999996,balanced
+Kalulu,Juventus,Dd;Dc,9,12.0,MEDIUM,Balanced Good: 0.88,24,0.88,21.8908872,balanced
+Kossounou,Atalanta,Dd;Dc,9,12.0,MEDIUM,Balanced Good: 0.87,22,0.87,21.46020699375,balanced
+Kelly L.,Juventus,Ds;Dc,7,10.0,MEDIUM,Balanced Good: 0.87,17,0.87,16.570086684375003,balanced
+Patric,Lazio,Dd;Dc,4,7.0,MEDIUM,Balanced Good: 0.85,7,0.85,9.0107548125,balanced
+Savona,Juventus,B;Dd;E,3,4.0,LOW,Balanced Fill,9,1.39,12.042204300000002,balanced
+Celik,Roma,B;Dd;E,7,8.0,LOW,Balanced Fill,18,1.38,28.299139049999994,balanced
+Rensch,Roma,B;Dd;E,5,6.0,LOW,Balanced Fill,14,1.38,20.095577249999995,balanced
+Kolasinac,Atalanta,B;Ds;E,7,8.0,LOW,Balanced Fill,17,1.37,28.084445549999998,balanced
+Cabal,Juventus,B;Ds;E,5,6.0,LOW,Balanced Fill,10,1.36,19.732361249999997,balanced
+Hysaj,Lazio,Dd;Ds;E,3,4.0,LOW,Balanced Fill,6,1.36,11.76943005,balanced
+Ahanor,Atalanta,B;Ds;E,6,7.0,LOW,Balanced Fill,11,1.35,23.566536000000003,balanced
+Mazzocchi,Napoli,Dd;Ds;E,3,4.0,LOW,Balanced Fill,5,1.35,11.678940000000003,balanced
+Terracciano F.,Milan,Dd;Ds;E,2,3.0,LOW,Balanced Fill,3,1.34,7.7142586500000006,balanced
+Delprato,Parma,B;Dd;E,8,9.0,LOW,Balanced Fill,21,1.08,25.242868,balanced
+Barbieri,Cremonese,Dd;Ds;E,3,4.0,LOW,Balanced Fill,8,1.08,9.287124,balanced
+Calabresi,Pisa,B;Dd;E,3,4.0,LOW,Balanced Fill,8,1.08,9.287124,balanced
+Masina,Torino,B;Ds;E,3,4.0,LOW,Balanced Fill,8,1.08,9.287124,balanced
+Sabelli,Genoa,Dd;Ds;E,5,6.0,LOW,Balanced Fill,11,1.07,15.43047,balanced

@@ -1,0 +1,57 @@
+Module,RoleNeed,Player,Team,Roles,Score
+4-2-3-1,Dd,Jimenez A.,Milan,Dd;Ds;E,1.551
+4-2-3-1,Dd,Darmian,Inter,B;Dd;E,1.551
+4-2-3-1,Dd,Savona,Juventus,B;Dd;E,1.529
+4-2-3-1,Dc,Pavard,Inter,Dd;Dc,0.935
+4-2-3-1,Dc,Kalulu,Juventus,Dd;Dc,0.924
+4-2-3-1,Dc,Kossounou,Atalanta,Dd;Dc,0.913
+4-2-3-1,Dc,Pavard,Inter,Dd;Dc,0.935
+4-2-3-1,Dc,Kalulu,Juventus,Dd;Dc,0.924
+4-2-3-1,Dc,Kossounou,Atalanta,Dd;Dc,0.913
+4-2-3-1,Ds,Jimenez A.,Milan,Dd;Ds;E,1.551
+4-2-3-1,Ds,Carlos Augusto,Inter,B;Ds;E,1.529
+4-2-3-1,Ds,Cabal,Juventus,B;Ds;E,1.496
+4-2-3-1,M,Calhanoglu,Inter,M;C,1.05
+4-2-3-1,M,Ederson D.S.,Atalanta,M;C,0.966
+4-2-3-1,M,Zambo Anguissa,Napoli,M;C,0.956
+4-2-3-1,M,Calhanoglu,Inter,M;C,1.05
+4-2-3-1,M,Ederson D.S.,Atalanta,M;C,0.966
+4-2-3-1,M,Zambo Anguissa,Napoli,M;C,0.956
+4-2-3-1,W,Da Cunha,Como,C;W;T,1.188
+4-2-3-1,W,Isaksen,Lazio,W;A,0.945
+4-2-3-1,W,Neres,Napoli,W;A,0.945
+4-2-3-1,T,Da Cunha,Como,C;W;T,1.188
+4-2-3-1,W,Da Cunha,Como,C;W;T,1.188
+4-2-3-1,W,Isaksen,Lazio,W;A,0.945
+4-2-3-1,W,Neres,Napoli,W;A,0.945
+4-2-3-1,A,Isaksen,Lazio,W;A,0.945
+4-2-3-1,A,Neres,Napoli,W;A,0.945
+4-2-3-1,Pc,Martinez L.,Inter,Pc,0.64
+4-4-2,Dd,Jimenez A.,Milan,Dd;Ds;E,1.551
+4-4-2,Dd,Darmian,Inter,B;Dd;E,1.551
+4-4-2,Dd,Savona,Juventus,B;Dd;E,1.529
+4-4-2,Dc,Pavard,Inter,Dd;Dc,0.935
+4-4-2,Dc,Kalulu,Juventus,Dd;Dc,0.924
+4-4-2,Dc,Kossounou,Atalanta,Dd;Dc,0.913
+4-4-2,Dc,Pavard,Inter,Dd;Dc,0.935
+4-4-2,Dc,Kalulu,Juventus,Dd;Dc,0.924
+4-4-2,Dc,Kossounou,Atalanta,Dd;Dc,0.913
+4-4-2,Ds,Jimenez A.,Milan,Dd;Ds;E,1.551
+4-4-2,Ds,Carlos Augusto,Inter,B;Ds;E,1.529
+4-4-2,Ds,Cabal,Juventus,B;Ds;E,1.496
+4-4-2,E,Jimenez A.,Milan,Dd;Ds;E,1.551
+4-4-2,E,Darmian,Inter,B;Dd;E,1.551
+4-4-2,E,Carlos Augusto,Inter,B;Ds;E,1.529
+4-4-2,M,Calhanoglu,Inter,M;C,1.05
+4-4-2,M,Ederson D.S.,Atalanta,M;C,0.966
+4-4-2,M,Zambo Anguissa,Napoli,M;C,0.956
+4-4-2,C,Da Cunha,Como,C;W;T,1.188
+4-4-2,C,Calhanoglu,Inter,M;C,1.05
+4-4-2,C,Ederson D.S.,Atalanta,M;C,0.966
+4-4-2,E,Jimenez A.,Milan,Dd;Ds;E,1.551
+4-4-2,E,Darmian,Inter,B;Dd;E,1.551
+4-4-2,E,Carlos Augusto,Inter,B;Ds;E,1.529
+4-4-2,A,Isaksen,Lazio,W;A,0.945
+4-4-2,A,Neres,Napoli,W;A,0.945
+4-4-2,Pc,Martinez L.,Inter,Pc,0.64
+4-4-2,Pc,Martinez L.,Inter,Pc,0.64

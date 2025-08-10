@@ -1,0 +1,29 @@
+Player,Team,Role,Market_Price,Bid_Amount,Priority,Notes,FVM,Convenienza_Today,Auction_Value,Strategy_Type
+Jimenez A.,Milan,Dd;Ds;E,5,8,MEDIUM,Conservative Premium: 1.41,18,1.41,20.585701499999995,conservative
+Darmian,Inter,B;Dd;E,4,7,MEDIUM,Conservative Premium: 1.41,14,1.41,16.372347599999998,conservative
+Carlos Augusto,Inter,B;Ds;E,10,13,MEDIUM,Conservative Premium: 1.39,31,1.39,41.447678999999994,conservative
+Da Cunha,Como,C;W;T,12,14,MEDIUM,Conservative Premium: 1.08,33,1.08,38.525046,conservative
+Fofana Y.,Milan,M;C,11,13,MEDIUM,Conservative Good: 0.90,37,0.9,28.176506531250002,conservative
+Mkhitaryan,Inter,C;T,9,11,MEDIUM,Conservative Good: 0.90,30,0.9,22.8241715625,conservative
+Pavard,Inter,Dd;Dc,8,10,MEDIUM,Conservative Good: 0.89,23,0.89,19.757346524999996,conservative
+Kalulu,Juventus,Dd;Dc,9,11,MEDIUM,Conservative Good: 0.88,24,0.88,21.8908872,conservative
+Kossounou,Atalanta,Dd;Dc,9,11,MEDIUM,Conservative Good: 0.87,22,0.87,21.46020699375,conservative
+Marusic,Lazio,Dd;Ds;E,8,9,LOW,Conservative Fill,23,1.39,32.777925599999996,conservative
+Savona,Juventus,B;Dd;E,3,4,LOW,Conservative Fill,9,1.39,12.042204300000002,conservative
+Celik,Roma,B;Dd;E,7,8,LOW,Conservative Fill,18,1.38,28.299139049999994,conservative
+Rensch,Roma,B;Dd;E,5,6,LOW,Conservative Fill,14,1.38,20.095577249999995,conservative
+Kolasinac,Atalanta,B;Ds;E,7,8,LOW,Conservative Fill,17,1.37,28.084445549999998,conservative
+Cabal,Juventus,B;Ds;E,5,6,LOW,Conservative Fill,10,1.36,19.732361249999997,conservative
+Hysaj,Lazio,Dd;Ds;E,3,4,LOW,Conservative Fill,6,1.36,11.76943005,conservative
+Ahanor,Atalanta,B;Ds;E,6,7,LOW,Conservative Fill,11,1.35,23.566536000000003,conservative
+Mazzocchi,Napoli,Dd;Ds;E,3,4,LOW,Conservative Fill,5,1.35,11.678940000000003,conservative
+Terracciano F.,Milan,Dd;Ds;E,2,3,LOW,Conservative Fill,3,1.34,7.7142586500000006,conservative
+Delprato,Parma,B;Dd;E,8,9,LOW,Conservative Fill,21,1.08,25.242868,conservative
+Barbieri,Cremonese,Dd;Ds;E,3,4,LOW,Conservative Fill,8,1.08,9.287124,conservative
+Calabresi,Pisa,B;Dd;E,3,4,LOW,Conservative Fill,8,1.08,9.287124,conservative
+Masina,Torino,B;Ds;E,3,4,LOW,Conservative Fill,8,1.08,9.287124,conservative
+Sabelli,Genoa,Dd;Ds;E,5,6,LOW,Conservative Fill,11,1.07,15.43047,conservative
+Zappa,Cagliari,B;Dd;E,6,7,LOW,Conservative Fill,13,1.06,18.430521000000002,conservative
+Oyegoke,Verona,B;Dd;E,2,3,LOW,Conservative Fill,4,1.06,6.062156,conservative
+Sernicola,Cremonese,Dd;Ds;E,1,2,LOW,Conservative Fill,2,1.06,3.0220389999999995,conservative
+Pulisic,Milan,T;A,28,29,LOW,Conservative Fill,216,1.03,107.1232512,conservative

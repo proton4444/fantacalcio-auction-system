@@ -1,0 +1,398 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tactical Alternative Targets</title>
+    <style>
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            margin: 0;
+            padding: 20px;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            min-height: 100vh;
+        }
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            background: white;
+            border-radius: 15px;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.2);
+            overflow: hidden;
+        }
+        .header {
+            background: linear-gradient(45deg, #2c3e50, #34495e);
+            color: white;
+            padding: 30px;
+            text-align: center;
+        }
+        .header h1 {
+            margin: 0;
+            font-size: 2.5em;
+            font-weight: 300;
+        }
+        .controls {
+            padding: 20px;
+            background: #f8f9fa;
+            border-bottom: 1px solid #dee2e6;
+        }
+        .module-selector {
+            display: flex;
+            justify-content: center;
+            gap: 10px;
+            margin-bottom: 20px;
+        }
+        .module-btn {
+            padding: 12px 24px;
+            border: none;
+            border-radius: 25px;
+            background: #6c757d;
+            color: white;
+            cursor: pointer;
+            font-size: 16px;
+            transition: all 0.3s ease;
+        }
+        .module-btn.active {
+            background: #007bff;
+            transform: translateY(-2px);
+            box-shadow: 0 4px 12px rgba(0,123,255,0.3);
+        }
+        .module-btn:hover {
+            background: #5a6268;
+        }
+        .module-btn.active:hover {
+            background: #0056b3;
+        }
+        .formation-display {
+            padding: 30px;
+            background: #f8f9fa;
+        }
+        .formation-title {
+            text-align: center;
+            font-size: 1.8em;
+            margin-bottom: 30px;
+            color: #2c3e50;
+        }
+        .pitch {
+            background: linear-gradient(90deg, #2d5a27 0%, #4a7c59 50%, #2d5a27 100%);
+            border-radius: 10px;
+            padding: 30px;
+            position: relative;
+            min-height: 600px;
+            margin: 0 auto;
+            max-width: 800px;
+        }
+        .pitch::before {
+            content: '';
+            position: absolute;
+            top: 50%;
+            left: 0;
+            right: 0;
+            height: 2px;
+            background: white;
+            transform: translateY(-1px);
+        }
+        .pitch::after {
+            content: '';
+            position: absolute;
+            top: 50%;
+            left: 50%;
+            width: 100px;
+            height: 100px;
+            border: 2px solid white;
+            border-radius: 50%;
+            transform: translate(-50%, -50%);
+        }
+        .formation-line {
+            display: flex;
+            justify-content: space-around;
+            align-items: center;
+            margin: 20px 0;
+            position: relative;
+            z-index: 2;
+        }
+        .player-position {
+            background: white;
+            border: 3px solid #007bff;
+            border-radius: 50%;
+            width: 80px;
+            height: 80px;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            cursor: pointer;
+            transition: all 0.3s ease;
+            box-shadow: 0 4px 8px rgba(0,0,0,0.2);
+        }
+        .player-position:hover {
+            transform: scale(1.1);
+            box-shadow: 0 6px 16px rgba(0,0,0,0.3);
+        }
+        .position-role {
+            font-size: 12px;
+            font-weight: bold;
+            color: #007bff;
+            margin-bottom: 2px;
+        }
+        .position-number {
+            font-size: 10px;
+            color: #6c757d;
+        }
+        .players-panel {
+            position: fixed;
+            top: 0;
+            right: -400px;
+            width: 400px;
+            height: 100vh;
+            background: white;
+            box-shadow: -5px 0 15px rgba(0,0,0,0.2);
+            transition: right 0.3s ease;
+            z-index: 1000;
+            overflow-y: auto;
+        }
+        .players-panel.open {
+            right: 0;
+        }
+        .panel-header {
+            background: #007bff;
+            color: white;
+            padding: 20px;
+            position: sticky;
+            top: 0;
+        }
+        .panel-title {
+            margin: 0;
+            font-size: 1.2em;
+        }
+        .close-panel {
+            position: absolute;
+            top: 15px;
+            right: 15px;
+            background: none;
+            border: none;
+            color: white;
+            font-size: 24px;
+            cursor: pointer;
+        }
+        .player-list {
+            padding: 20px;
+        }
+        .player-item {
+            background: #f8f9fa;
+            border-radius: 8px;
+            padding: 15px;
+            margin-bottom: 10px;
+            border-left: 4px solid #007bff;
+        }
+        .player-name {
+            font-weight: bold;
+            color: #2c3e50;
+            margin-bottom: 5px;
+        }
+        .player-team {
+            color: #6c757d;
+            font-size: 14px;
+            margin-bottom: 5px;
+        }
+        .player-roles {
+            background: #e9ecef;
+            padding: 4px 8px;
+            border-radius: 4px;
+            font-size: 12px;
+            display: inline-block;
+            margin-right: 10px;
+        }
+        .player-score {
+            color: #28a745;
+            font-weight: bold;
+            float: right;
+        }
+        .overlay {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100vw;
+            height: 100vh;
+            background: rgba(0,0,0,0.5);
+            z-index: 999;
+            display: none;
+        }
+        .overlay.show {
+            display: block;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="header">
+            <h1>⚽ Tactical Alternative Targets</h1>
+        </div>
+        
+        <div class="controls">
+            <div class="module-selector">
+                <button class="module-btn active" data-module="4-2-3-1">4-2-3-1</button>
+                <button class="module-btn" data-module="4-4-2">4-4-2</button>
+                <button class="module-btn" data-module="3-5-2">3-5-2</button>
+            </div>
+        </div>
+        
+        <div class="formation-display">
+            <div class="formation-title" id="formationTitle">Formation: 4-2-3-1</div>
+            <div class="pitch" id="pitch">
+                <!-- Formation will be dynamically generated -->
+            </div>
+        </div>
+    </div>
+    
+    <div class="overlay" id="overlay"></div>
+    <div class="players-panel" id="playersPanel">
+        <div class="panel-header">
+            <h3 class="panel-title" id="panelTitle">Position Players</h3>
+            <button class="close-panel" id="closePanel">&times;</button>
+        </div>
+        <div class="player-list" id="playerList">
+            <!-- Players will be dynamically loaded -->
+        </div>
+    </div>
+
+    <script>
+        const formations = {
+            "4-2-3-1": {
+                roles: ["Dd","Dc","Dc","Ds","M","M","W","T","W","A","Pc"],
+                lines: [
+                    ["Pc"],
+                    ["A"],
+                    ["W", "T", "W"],
+                    ["M", "M"],
+                    ["Dd", "Dc", "Dc", "Ds"]
+                ]
+            },
+            "4-4-2": {
+                roles: ["Dd","Dc","Dc","Ds","E","M","C","E","A","Pc","Pc"],
+                lines: [
+                    ["Pc", "Pc"],
+                    ["A"],
+                    ["E", "M", "C", "E"],
+                    ["Dd", "Dc", "Dc", "Ds"]
+                ]
+            },
+            "3-5-2": {
+                roles: ["Dc","Dc","Dc","E","M","C","C","E","T","Pc","Pc"],
+                lines: [
+                    ["Pc", "Pc"],
+                    ["T"],
+                    ["E", "M", "C", "C", "E"],
+                    ["Dc", "Dc", "Dc"]
+                ]
+            }
+        };
+        
+        let playersData = [];
+        let currentModule = "4-2-3-1";
+        
+        // Load CSV data
+        async function loadPlayersData() {
+            try {
+                const response = await fetch('../output/alternative_targets.csv');
+                const csvText = await response.text();
+                const lines = csvText.trim().split('\n');
+                const headers = lines[0].split(',');
+                
+                playersData = lines.slice(1).map(line => {
+                    const values = line.split(',');
+                    const player = {};
+                    headers.forEach((header, index) => {
+                        player[header] = values[index];
+                    });
+                    return player;
+                });
+                
+                renderFormation(currentModule);
+            } catch (error) {
+                console.error('Error loading players data:', error);
+            }
+        }
+        
+        function renderFormation(module) {
+            const formation = formations[module];
+            const pitch = document.getElementById('pitch');
+            const title = document.getElementById('formationTitle');
+            
+            title.textContent = `Formation: ${module}`;
+            pitch.innerHTML = '';
+            
+            let roleIndex = 0;
+            formation.lines.forEach((line, lineIndex) => {
+                const lineDiv = document.createElement('div');
+                lineDiv.className = 'formation-line';
+                
+                line.forEach(role => {
+                    const positionDiv = document.createElement('div');
+                    positionDiv.className = 'player-position';
+                    positionDiv.innerHTML = `
+                        <div class="position-role">${role}</div>
+                        <div class="position-number">${roleIndex + 1}</div>
+                    `;
+                    
+                    positionDiv.addEventListener('click', () => showPlayersForRole(module, role));
+                    lineDiv.appendChild(positionDiv);
+                    roleIndex++;
+                });
+                
+                pitch.appendChild(lineDiv);
+            });
+        }
+        
+        function showPlayersForRole(module, role) {
+            const filteredPlayers = playersData.filter(player => 
+                player.Module === module && player.RoleNeed === role
+            );
+            
+            const panel = document.getElementById('playersPanel');
+            const overlay = document.getElementById('overlay');
+            const panelTitle = document.getElementById('panelTitle');
+            const playerList = document.getElementById('playerList');
+            
+            panelTitle.textContent = `${role} - ${module}`;
+            
+            playerList.innerHTML = filteredPlayers.map(player => `
+                <div class="player-item">
+                    <div class="player-name">${player.Player}</div>
+                    <div class="player-team">${player.Team}</div>
+                    <div>
+                        <span class="player-roles">${player.Roles}</span>
+                        <span class="player-score">${player.Score}</span>
+                    </div>
+                </div>
+            `).join('');
+            
+            panel.classList.add('open');
+            overlay.classList.add('show');
+        }
+        
+        function closePanel() {
+            const panel = document.getElementById('playersPanel');
+            const overlay = document.getElementById('overlay');
+            panel.classList.remove('open');
+            overlay.classList.remove('show');
+        }
+        
+        // Event listeners
+        document.querySelectorAll('.module-btn').forEach(btn => {
+            btn.addEventListener('click', (e) => {
+                document.querySelectorAll('.module-btn').forEach(b => b.classList.remove('active'));
+                e.target.classList.add('active');
+                currentModule = e.target.dataset.module;
+                renderFormation(currentModule);
+            });
+        });
+        
+        document.getElementById('closePanel').addEventListener('click', closePanel);
+        document.getElementById('overlay').addEventListener('click', closePanel);
+        
+        // Initialize
+        loadPlayersData();
+    </script>
+</body>
+</html>
